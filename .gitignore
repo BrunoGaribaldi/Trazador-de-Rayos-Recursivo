@@ -1,0 +1,3 @@
+# Productos de compilación: se regeneran con `make`, no van al repo.
+bin/
+build/
